@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/style.css"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+
+<div class="row">
+<div class="col-7  offset-2">
+<form method="post" action="/listing" class="needs-validation" novalidate>
+  
+
+<div class="mb-3">
+<label for="title" class="form-label">Title</label>
+<input name="title" class="form-control"  placeholder="Enter title" type="text"  required/>
+<div class="valid-feedback"> thanks for entry</div>
+<div class="invalid-feedback">Please Enter Valid Response</div>  
+ </div>
+
+<div class="mb-3">
+<label for="description" class="form-label">Description</label>
+<textarea name="description"  class="form-control" placeholder="Enter  place description" type="text" required/></textarea>
+<div class="invalid-feedback">Please Enter Valid Response</div>  
+</div>
+
+<div class="mb-3">
+<label for="image" class="form-label">Image</label>
+<input name="image"  class="form-control" placeholder="enter  your image url " type="text" />
+</div>
+
+<div class="row">
+
+<div class="mb-3 col-md-4">
+<label for="price" class="form-label">Price</label>
+<input name="price"  class="form-control" placeholder="enter offer price" type="text" required/>
+<div class="invalid-feedback">Please Enter Valid Response</div>  
+</div>
+
+<div class="mb-3 col-md-8">
+<label for="country" class="form-label">Country</label>
+<input name="country" class="form-control" placeholder="enter country name " type="text" required/>
+<div class="invalid-feedback">Please Enter Valid Response</div>  
+</div>
+
+</div>
+
+<div class="mb-3">
+<label for="Location" class="form-label">Location</label>
+<input name="location" class="form-control" placeholder="enter location" type="text"  required/>
+<div class="invalid-feedback">Please Enter Valid Response</div>  
+</div>
+
+<button type="submit" class="btn btn-primary"> ADD</button>
+</form>
+
+</div>
+</div>
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</html>

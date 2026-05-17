@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<div class="row">
+<div class="col -5 ">
+
+<form method="post" action="/listing/<%=post.id%>/update?_method=put"  class="needs-validation" novalidate>
+
+<div class="mb-3">
+<label for="title" class="form-label">Title</label>
+<input name="title"  class="form-control" value="<%=post.title%>" type="text" required/>
+<div class="invalid-feedback">Please Enter a valid Response</div>
+</div>
+
+<div class="mb-3">
+<label for="description" class="form-label">Description</label>
+<textarea name="description" class="form-control"   type="text"  required/><%=post.description%></textarea>
+<div class="invalid-feedback">Please Enter a valid Response</div>
+</div>
+
+<div class="mb-3">
+<label for="image" class="form-label">Image</label>
+<input name="image"   value="<%=post.image%>"  class="form-control"  type="text" required/>
+<div class="invalid-feedback">Please Enter a valid Response</div>
+</div>
+
+<div class="row">
+
+<div class="mb-3 col-4">
+<label for="price" class="form-label">Price</label>
+<input name="price"   value="<%=post.price%>" class="form-control"  type="text"  required/>
+<div class="invalid-feedback">Please Enter a valid Response</div>
+</div>
+
+<div class="mb-3 col-8">
+<label for="country" class="form-label">Country</label>
+<input name="country" value="<%=post.country%>"  class="form-control"  type="text"  required/>
+<div class="invalid-feedback">Please Enter a valid Response</div>
+</div>
+
+
+</div>
+
+<div class="mb-3">
+<label for="location" class="form-label">Location</label>
+<input name="location" value="<%=post.location%>"  class="form-control"  type="text" required/>
+<div class="invalid-feedback">Please Enter a valid Response</div>
+</div>
+
+<button type="submit"  class="btn btn-primary"> FINILISE </button>
+</form>
+
+</div>
+</div>
+
+</body>
+</html>
